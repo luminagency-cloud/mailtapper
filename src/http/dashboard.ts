@@ -121,11 +121,7 @@ export const dashboardHtml = `<!doctype html>
 </style>
 </head>
 <body>
-<<<<<<< HEAD
 <header class="top"><div class="brand">MailTapper <span class="ver">v${serviceVersion}</span></div><div id="who" class="who"></div></header>
-=======
-<header class="top"><div class="brand">MailTapper <span class="small">v${serviceVersion}</span></div><div id="who" class="who"></div></header>
->>>>>>> d916a047f10f9a02fe465ee9405f6496ac4a9596
 <nav id="tabbar" class="tabbar hidden" aria-label="Sections">
   <button data-tab="mailboxes" type="button">Mailboxes</button>
   <button data-tab="clients" type="button">Accounts</button>

@@ -59,7 +59,7 @@ describe("email sign-in", () => {
     assert.doesNotThrow(() => new Function(js));
     assert.match(res.body, /\/auth\/login/);
     const { serviceVersion } = await import("../src/version.js");
-    assert.ok(res.body.includes(`MailTapper <span class="small">v${serviceVersion}</span>`));
+    assert.ok(res.body.includes(`MailTapper <span class="ver">v${serviceVersion}</span>`));
   });
 
   it("records sanitized sign-in failures and keeps the response useful", async () => {
